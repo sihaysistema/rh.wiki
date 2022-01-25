@@ -30,7 +30,7 @@ Aplicación complemento de modulo **Recursos Humanos** para hacer la prueba psim
 
 En la parte izquierda encontraras el acceso al modulo.
 
-![rh-1](/../assets/img/rh-1.png)
+![rh-1](../assets/img/rh-1.png)
 
 **Consta de 3 secciones.**
 
@@ -52,7 +52,7 @@ En este doctype se encuentran 100 preguntas con sus parámetros que se utilizan 
 
 El usuario con los perfiles de rol **Administrador** y **RH-L3** tiene los permisos de:
 
-<img src="/../assets/img/rhrol-1.png" alt="rhrol-1" style="zoom:75%;" />
+<img src="../assets/img/rhrol-1.png" alt="rhrol-1" style="zoom:75%;" />
 
 **RH-L2**
 
@@ -74,7 +74,7 @@ Su finalidad es crear perfiles de personalidad para X puesto de desee. Los resul
 
 Los usuarios con perfil de rol **Administrador** y **RH-L3** tiene los permisos de:
 
-<img src="/../assets/img/rhrol-2.png" alt="rhrol-2" style="zoom:75%;" />
+<img src="../assets/img/rhrol-2.png" alt="rhrol-2" style="zoom:75%;" />
 
 **RH-L2**
 
@@ -92,7 +92,7 @@ Si tiene los permisos correctos podrá acceder al doctype, al entrar encontrara 
 
 `Sección parametros de big5` en esta sección encontrara campos para mínimos y máximos con las distintas categorías que tiene el BIG 5, **Extraversión, Aceptabilidad, Concienciación, Apertura** llene los campos como mas le convenga. Ejemplo:
 
-![rh-2](/../assets/img/rh-2.png)
+![rh-2](../assets/img/rh-2.png)
 
 Al terminar de llenar los datos solo presione el botón **Guardar**
 
@@ -108,7 +108,7 @@ Es una pagina donde se genera el cuestionario de BI5 con las preguntas ordenadas
 
 Los usuarios con los siguientes roles podrán acceder al cuestionario.
 
-![rhrol-3](/../assets/img/rhrol-3.png)
+![rhrol-3](../assets/img/rhrol-3.png)
 
 #### ¿Como hacer la prueba BIG5?
 
@@ -116,17 +116,17 @@ Los usuarios con los siguientes roles podrán acceder al cuestionario.
 
 Acceda a la pagina desde el modulo RH como se muestra en la imagen.
 
-![rh-3](/../assets/img/rh-3.png)
+![rh-3](../assets/img/rh-3.png)
 
 Al entrar encontrara lo siguiente:
 
-![rh-4](/../assets/img/rh-4.png)
+![rh-4](../assets/img/rh-4.png)
 
 Complete cada pregunta marcando una de las 5 opciones.
 
 Al finalizar el cuestionario presione el botón **COMPLETAR** la barra en la parte superior debe estar al 100% es decir responder todas las preguntas sinceramente.
 
-![rh-5](/../assets/img/rh-5.png)
+![rh-5](../assets/img/rh-5.png)
 
 #### Resultados de prueba
 
@@ -134,7 +134,7 @@ Tras completar el resultado se mostraran sus resultados, estos se guardaran auto
 
 > Los resultados los debe revisar el jefe de recursos humanos o similar para terminar de filtrar los perfiles.
 
-![rh-6](/../assets/img/rh-6.png)
+![rh-6](../assets/img/rh-6.png)
 
 ## Sección Resultados
 
@@ -144,19 +144,19 @@ Tras completar el resultado se mostraran sus resultados, estos se guardaran auto
 
 En el se guardan todos los resultados de las pruebas que se generen.
 
-![rh-7](/../assets/img/rh-7.png)
+![rh-7](../assets/img/rh-7.png)
 
 #### Permisos
 
 El usuario con rol de permisos **Administrator** y **RH-L3** puede:
 
-![rhrol-4](/../assets/img/rhrol-4.png)
+![rhrol-4](../assets/img/rhrol-4.png)
 
 El usuario con el rol de permisos **RH-L2** solo puede leer y seleccionar. El rol de permisos **RH-L1** no tiene acceso a este doctype.
 
 #### ¿Como entender los resultados?
 
-![rh-8](/../assets/img/rh-8.png)
+![rh-8](../assets/img/rh-8.png)
 
 En la parte superior encontrara quien, fecha hora y desde donde se completo la prueba.
 
@@ -166,4 +166,4 @@ En la sección **Perfiles recomendados**  encontrara uno, varios o ningún perfi
 
 **Desde la lista de resultados** puede usar los filtros para obtener datos fácilmente. Ejemplo: Obteniendo a los usuarios que aplican para el puesto de Investigador.
 
-![rh-9](/../assets/img/rh-9.png)
+![rh-9](../assets/img/rh-9.png)
