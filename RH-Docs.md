@@ -30,7 +30,7 @@ Aplicación complemento de modulo **Recursos Humanos** para hacer la prueba psim
 
 En la parte izquierda encontraras el acceso al modulo.
 
-![rh-1](../assets/img/rh-1.png)
+![rh-1](./../assets/img/rh-1.png)
 
 **Consta de 3 secciones.**
 
